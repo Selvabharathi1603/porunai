@@ -1,0 +1,579 @@
+
+> porunai-frontend@0.1.0 lint
+> eslint
+
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\app\layout.tsx
+  21:9  warning  Custom fonts not added in `pages/_document.js` will only load for a single page. This is discouraged. See: https://nextjs.org/docs/messages/no-page-custom-font  @next/next/no-page-custom-font
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\admin\cms\BanquetCmsStudio.tsx
+  690:25  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\admin\cms\CafeMediaPicker.tsx
+  207:11  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  327:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\admin\cms\CafeMenuEditor.tsx
+  460:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\admin\cms\CoworkingCmsStudio.tsx
+  1759:25  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\admin\cms\CoworkingMediaPicker.tsx
+  168:13  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  220:23  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\admin\cms\HomePageSettingsPanel.tsx
+  1502:25  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\admin\cms\PoolCmsStudio.tsx
+  102:13  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @next/next/no-img-element
+  340:59  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\admin\cms\PoolCmsStudio.tsx:340:59
+  338 |     }catch{if(!signal?.aborted)setLoadError("Cannot load pool content. Reload the editor to retry.")}
+  339 |   },[apply]);
+> 340 |   React.useEffect(()=>{const c=new AbortController();void load("",c.signal);return()=>c.abort()},[load]);
+      |                                                           ^^^^ Avoid calling setState() directly within an effect
+  341 |   const handlePersist=async(mode:"draft"|"publish")=>{
+  342 |    if(saving||!version)return;
+  343 |    if(mode==="publish"&&!confirm("Publish all pool sections?"))return;  react-hooks/set-state-in-effect
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\admin\cms\TurfCmsStudio.tsx
+  214:31  warning  '_v' is assigned a value but never used                                                                                                                                                                                                                                                  @typescript-eslint/no-unused-vars
+  223:31  warning  '_v' is assigned a value but never used                                                                                                                                                                                                                                                  @typescript-eslint/no-unused-vars
+  576:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  871:25  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\admin\layout\UnifiedDeskPanel.tsx
+  10:3  warning  'Calendar' is defined but never used     @typescript-eslint/no-unused-vars
+  21:3  warning  'ShieldCheck' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\admin\operations\FinanceGstPanel.tsx
+  4:20  warning  'IndianRupee' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\admin\turf\TurfManagementStudio.tsx
+    8:3   warning  'BarChart3' is defined but never used                                                                                                                                                                                                                                                    @typescript-eslint/no-unused-vars
+   10:3   warning  'CheckCircle2' is defined but never used                                                                                                                                                                                                                                                 @typescript-eslint/no-unused-vars
+   20:3   warning  'Tag' is defined but never used                                                                                                                                                                                                                                                          @typescript-eslint/no-unused-vars
+  524:27  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\auth\AuthContext.tsx
+  109:10  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\auth\AuthContext.tsx:109:10
+  107 |
+  108 |   useEffect(() => {
+> 109 |     void refreshUser();
+      |          ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  110 |   }, [refreshUser]);
+  111 |
+  112 |   const openAuthModal = useCallback((options?: OpenAuthModalOptions) => {  react-hooks/set-state-in-effect
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\auth\AuthModal.tsx
+   17:3  warning  'Phone' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      @typescript-eslint/no-unused-vars
+   19:3  warning  'ShieldCheck' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                @typescript-eslint/no-unused-vars
+   21:3  warning  'Sparkles' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unused-vars
+   90:5  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\auth\AuthModal.tsx:90:5
+  88 |   useEffect(() => {
+  89 |     if (!isModalOpen) return;
+> 90 |     setStep("phone");
+     |     ^^^^^^^ Avoid calling setState() directly within an effect
+  91 |     setErrorMsg(null);
+  92 |     setAttemptsRemaining(null);
+  93 |     setDigits(["", "", "", "", "", ""]);                                                                           react-hooks/set-state-in-effect
+  149:7  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\auth\AuthModal.tsx:149:7
+  147 |   useEffect(() => {
+  148 |     if (!handleEdited) {
+> 149 |       setClubHandle(suggestHandle(fullName));
+      |       ^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  150 |     }
+  151 |   }, [fullName, handleEdited]);
+  152 |                                                                                                  react-hooks/set-state-in-effect
+  158:7  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\auth\AuthModal.tsx:158:7
+  156 |     const cleaned = clubHandle.trim().toLowerCase().replace(/^@/, "").replace(/[^a-z0-9._]/g, "");
+  157 |     if (!cleaned) {
+> 158 |       setHandleStatus("idle");
+      |       ^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  159 |       return;
+  160 |     }
+  161 |     if (cleaned.length < 3 || cleaned.length > 24) {  react-hooks/set-state-in-effect
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\banquet\BanquetEnquirySection.tsx
+  114:5   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\banquet\BanquetEnquirySection.tsx:114:5
+  112 |   useEffect(() => {
+  113 |     let active = true;
+> 114 |     setLoadingAvail(true);
+      |     ^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  115 |     fetch(
+  116 |       `${API_BASE}/api/banquet/availability?month=${encodeURIComponent(monthKey)}&hallName=${encodeURIComponent(
+  117 |         selection.selectedHall || ""  react-hooks/set-state-in-effect
+  293:7   warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     @next/next/no-img-element
+  475:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     @next/next/no-img-element
+  546:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\banquet\BanquetGallerySection.tsx
+  134:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  181:23  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  201:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  294:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\banquet\BanquetHeroSection.tsx
+   42:7   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\banquet\BanquetHeroSection.tsx:42:7
+  40 |
+  41 |     if (prefersReduced || hero.curtainEnabled === false) {
+> 42 |       setRevealed(true);
+     |       ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  43 |       if (leftCurtainRef.current) gsap.set(leftCurtainRef.current, { xPercent: -102 });
+  44 |       if (rightCurtainRef.current) gsap.set(rightCurtainRef.current, { xPercent: 102 });
+  45 |       if (crestRef.current) gsap.set(crestRef.current, { opacity: 0 });  react-hooks/set-state-in-effect
+  148:9   warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              @next/next/no-img-element
+  154:9   warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              @next/next/no-img-element
+  171:11  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              @next/next/no-img-element
+  176:11  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              @next/next/no-img-element
+  238:9   warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              @next/next/no-img-element
+  251:9   warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              @next/next/no-img-element
+  262:11  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\banquet\BanquetOccasionsSection.tsx
+  184:25  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  202:29  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  264:25  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\banquet\BanquetPackagesSection.tsx
+   99:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  116:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  141:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  159:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  167:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\banquet\BanquetVenueSection.tsx
+  252:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\book-now\BookNowCheckoutDrawer.tsx
+  200:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  202:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\book-now\BookNowExperience.tsx
+  334:13  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  354:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  438:23  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  559:29  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  603:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  913:23  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\booking\BookingCheckoutModal.tsx
+  115:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\booking\BookingCheckoutModal.tsx:115:7
+  113 |   useEffect(() => {
+  114 |     if (!open) {
+> 115 |       setProcessing(false);
+      |       ^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  116 |       setErrorMsg(null);
+  117 |       setPriceChangedNotice(null);
+  118 |       setAppliedCoupon(null);                                                                                                                    react-hooks/set-state-in-effect
+  142:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\booking\BookingCheckoutModal.tsx:142:7
+  140 |     if (!open || phase !== "payment" || !pendingBookingId) return;
+  141 |     if (holdSecondsLeft <= 0) {
+> 142 |       setErrorMsg("Your 10-minute payment hold has expired. Please re-initiate checkout.");
+      |       ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  143 |       setPendingBookingId(undefined);
+  144 |       setProcessing(false);
+  145 |       return;  react-hooks/set-state-in-effect
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\booking\TrayContext.tsx
+  48:36  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\booking\TrayContext.tsx:48:36
+  46 |       if (raw) {
+  47 |         const parsed = JSON.parse(raw);
+> 48 |         if (Array.isArray(parsed)) setItems(parsed);
+     |                                    ^^^^^^^^ Avoid calling setState() directly within an effect
+  49 |       }
+  50 |     } catch {
+  51 |       // ignore storage errors  react-hooks/set-state-in-effect
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\cafe\CafeFavouritesSection.tsx
+  115:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\cafe\CafeGallerySection.tsx
+  146:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  196:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  237:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\cafe\CafeHeroSection.tsx
+  153:11  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  191:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  236:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  246:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\cafe\CafeMenuBookSection.tsx
+  467:33  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  590:35  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\coworking\CoworkingBookingSection.tsx
+  135:45  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\coworking\CoworkingBookingSection.tsx:135:45
+  133 |   useEffect(() => {
+  134 |     if (authUser) {
+> 135 |       if (!guestName && authUser.full_name) setGuestName(authUser.full_name);
+      |                                             ^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  136 |       if (!guestPhone && (authUser.phone || authUser.whatsapp_phone)) {
+  137 |         setGuestPhone(authUser.phone || authUser.whatsapp_phone || "");
+  138 |       }  react-hooks/set-state-in-effect
+  155:5   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\coworking\CoworkingBookingSection.tsx:155:5
+  153 |     if (!selectedDate) return;
+  154 |     let active = true;
+> 155 |     setCheckingAvail(true);
+      |     ^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  156 |     fetch(`${API_BASE}/api/coworking/availability?date=${encodeURIComponent(selectedDate)}`, {
+  157 |       cache: "no-store",
+  158 |     })                                                                                                    react-hooks/set-state-in-effect
+  398:27  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      @next/next/no-img-element
+  765:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\coworking\CoworkingFinalCtaSection.tsx
+  116:11  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\coworking\CoworkingGallerySection.tsx
+  159:23  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  209:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  277:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\coworking\CoworkingHeroSection.tsx
+  166:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\coworking\CoworkingTestimonialsSection.tsx
+  142:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\coworking\FindYourSpaceSection.tsx
+   58:22  warning  'setUserPaused' is assigned a value but never used                                                                                                                                                                                                                                       @typescript-eslint/no-unused-vars
+  251:9   warning  'stepWorkspace' is assigned a value but never used                                                                                                                                                                                                                                       @typescript-eslint/no-unused-vars
+  355:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  378:25  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  442:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  485:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  492:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  534:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\coworking\MembershipsSection.tsx
+  110:42  error    Compilation Skipped: Existing memoization could not be preserved
+
+React Compiler has skipped optimizing this component because the existing manual memoization could not be preserved. The inferred dependencies did not match the manually specified dependencies, which could cause the value to change more or less frequently than expected. The inferred dependency was `data`, but the source dependencies were [selectedTier, data?.cycles]. Inferred less specific property than source.
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\coworking\MembershipsSection.tsx:110:42
+  108 |   }, [filteredTiers, selectedTierId]);
+  109 |
+> 110 |   const availableCyclesForTier = useMemo(() => {
+      |                                          ^^^^^^^
+> 111 |     if (!selectedTier) return [];
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 112 |     const configuredOrder = data?.cycles?.length
+      …
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 123 |     return ordered;
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 124 |   }, [selectedTier, data?.cycles]);
+      | ^^^^ Could not preserve existing manual memoization
+  125 |
+  126 |   const [selectedCycle, setSelectedCycle] = useState<string>("");
+  127 |   const activeCycle = useMemo(() => {  react-hooks/preserve-manual-memoization
+  448:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\coworking\WorkspaceSpecsSection.tsx
+  265:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\layout\ClubFooter.tsx
+  139:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  284:23  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\layout\Navbar.tsx
+  135:9   warning  'isBanquet' is assigned a value but never used                                                                                                                                                                                                                                           @typescript-eslint/no-unused-vars
+  182:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\pool\PoolAcademyEnquiry.tsx
+  229:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\pool\PoolBookingSection.tsx
+  119:18  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\pool\PoolBookingSection.tsx:119:18
+  117 |   useEffect(() => {
+  118 |     if (authUser) {
+> 119 |       if (!name) setName(authUser.full_name || "");
+      |                  ^^^^^^^ Avoid calling setState() directly within an effect
+  120 |       if (!phone) setPhone(authUser.whatsapp_phone || authUser.phone || "");
+  121 |     }
+  122 |   }, [authUser, name, phone]);   react-hooks/set-state-in-effect
+  144:10  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\pool\PoolBookingSection.tsx:144:10
+  142 |
+  143 |   useEffect(() => {
+> 144 |     void fetchLivePoolSlots(selectedDateIso);
+      |          ^^^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  145 |   }, [selectedDateIso, fetchLivePoolSlots]);
+  146 |
+  147 |   // Mascot GSAP entrance & restrained idle float (paused offscreen)                          react-hooks/set-state-in-effect
+  255:23  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\pool\PoolBookingSection.tsx:255:23
+  253 |         (s) => s.status === "AVAILABLE" && s.remaining_capacity >= swimmers
+  254 |       );
+> 255 |       if (firstAvail) setSelectedSlotId(firstAvail.id);
+      |                       ^^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  256 |     }
+  257 |   }, [laneSlots, selectedSlotId, swimmers]);
+  258 |  react-hooks/set-state-in-effect
+  386:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\pool\PoolCleaningSection.tsx
+   96:11  warning  'outEl' is assigned a value but never used                                                                                                                                                                                                                                               @typescript-eslint/no-unused-vars
+  148:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\pool\PoolHero.tsx
+   7:3  warning  'eyebrow' is defined but never used                                                                                                                                                                                                                                                      @typescript-eslint/no-unused-vars
+   8:3  warning  'tamilTag' is defined but never used                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+  82:9  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\pool\PoolTrustSection.tsx
+  278:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  311:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\turf\AboutTurfSection.tsx
+   15:3   warning  'Sparkles' is defined but never used                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+  184:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  304:19  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\turf\BookingSlotsSection.tsx
+   15:3   warning  'Clock' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  @typescript-eslint/no-unused-vars
+  212:26  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\turf\BookingSlotsSection.tsx:212:26
+  210 |   useEffect(() => {
+  211 |     if (authUser) {
+> 212 |       if (!customerName) setCustomerName(authUser.full_name || "");
+      |                          ^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  213 |       if (!customerPhone) setCustomerPhone(authUser.whatsapp_phone || authUser.phone || "");
+  214 |       if (!customerEmail && authUser.email) setCustomerEmail(authUser.email);
+  215 |     }  react-hooks/set-state-in-effect
+  262:10  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\turf\BookingSlotsSection.tsx:262:10
+  260 |
+  261 |   useEffect(() => {
+> 262 |     void fetchDayAvailability(selectedDateIso);
+      |          ^^^^^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  263 |   }, [selectedDateIso, fetchDayAvailability]);
+  264 |
+  265 |   useEffect(() => {                                                                                                                                                                   react-hooks/set-state-in-effect
+  267:10  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\turf\BookingSlotsSection.tsx:267:10
+  265 |   useEffect(() => {
+  266 |     const today = getIstTodayIso();
+> 267 |     void fetchCalendarRange(today, addDaysIso(today, 35));
+      |          ^^^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  268 |   }, [fetchCalendarRange]);
+  269 |
+  270 |   const sportsList = useMemo(                                                                                                                               react-hooks/set-state-in-effect
+  332:7   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\turf\BookingSlotsSection.tsx:332:7
+  330 |     if (!availability) return;
+  331 |     if (availability.rules.bookingMode === "FIXED") {
+> 332 |       setSelectedFixedIds((prev) =>
+      |       ^^^^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  333 |         prev.filter((id) =>
+  334 |           availability.fixedSlots.some((s) => s.id === id && s.status === "AVAILABLE")
+  335 |         )                                                         react-hooks/set-state-in-effect
+  805:29  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\turf\SplitBillSection.tsx
+   6:10  warning  'Calculator' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      @typescript-eslint/no-unused-vars
+  55:7   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\turf\SplitBillSection.tsx:55:7
+  53 |   React.useEffect(() => {
+  54 |     if (syncedFee && syncedFee > 0) {
+> 55 |       setTotalFeeInput(String(syncedFee));
+     |       ^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  56 |     }
+  57 |   }, [syncedFee]);
+  58 |  react-hooks/set-state-in-effect
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\turf\TeammateMatchSection.tsx
+  6:41  warning  'Users' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\turf\TurfArenaShowcase.tsx
+  211:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\turf\TurfHeroSection.tsx
+   64:5   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\turf\TurfHeroSection.tsx:64:5
+  62 |     if (typeof window === "undefined") return;
+  63 |     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
+> 64 |     setPrefersReducedMotion(media.matches);
+     |     ^^^^^^^^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  65 |     const handler = (e: MediaQueryListEvent) =>
+  66 |       setPrefersReducedMotion(e.matches);
+  67 |     media.addEventListener("change", handler);  react-hooks/set-state-in-effect
+  136:9   warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  @next/next/no-img-element
+  279:21  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\components\client\turf\TurfMascot.tsx
+  91:7  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\Selva\PORUNAI NEW\frontend\src\types\liquid-glass.d.ts
+  16:28  warning  'T' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 130 problems (22 errors, 108 warnings)
+
+npm notice
+npm notice New major version of npm available! 10.8.2 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

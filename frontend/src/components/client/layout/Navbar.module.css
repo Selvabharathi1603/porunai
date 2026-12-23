@@ -1,0 +1,40 @@
+.drawer{position:absolute;inset:calc(100% + 6px) 12px auto;max-height:calc(100dvh - 110px - env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.drawer a,.drawer button{min-height:44px;display:flex;align-items:center;font-size:14px}
+.drawer>div:last-child button{justify-content:center}
+.drawer a:focus-visible,.drawer button:focus-visible{outline:2px solid #f5c724;outline-offset:-2px}
+@media(max-width:639px){
+ .bar{padding-inline:12px 8px;gap:6px}
+ .bar>a img{height:50px;max-width:clamp(84px,30vw,124px)}
+ .actions{gap:6px}
+ .actions>a,.actions>button{min-height:44px;min-width:44px;padding-inline:12px}
+ .actions>button[aria-haspopup=menu]{display:none}
+ .actions>button[aria-controls]{padding:10px}
+ .actions>button[aria-controls] svg{height:20px;width:20px}
+}
+@keyframes drop{from{opacity:0;transform:translateY(-6px)}}
+@media(prefers-reduced-motion:no-preference){.drawer{animation:drop .2s ease-out}}
+
+.glass {
+  background:linear-gradient(145deg,#325844eb,#0b241df5);
+  border:1px solid #fff5c449;
+  box-shadow:inset 0 1px 0 #ffffff30,0 18px 44px #03181055;
+}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
+  .glass {
+    background:linear-gradient(145deg,#ffffff12,#0002),color-mix(in srgb,var(--menu-tint) var(--menu-opacity),transparent);
+    backdrop-filter:blur(var(--menu-blur)) saturate(150%);
+    -webkit-backdrop-filter:blur(var(--menu-blur)) saturate(150%);
+  }
+}
+.facility {
+  color:#fffdf4;background:#ffffff07;border:1px solid transparent;
+  transition:background var(--menu-duration),border-color var(--menu-duration),color var(--menu-duration);
+}
+.facility:is(:hover,:focus-visible,:active) {
+  background:#eaffed1c;color:#ffe684;border-color:#ffffff40;
+}
+.facility[aria-current] {
+  color:var(--menu-accent);background:linear-gradient(100deg,#f5c72430,#f5c72409);
+  border-color:#f5c72469;
+}
+.drawer .facility:last-child:nth-child(odd) {grid-column:1/-1}

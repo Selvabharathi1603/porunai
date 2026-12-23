@@ -1,0 +1,63 @@
+.home,.booking{background:#0a211a;color:#fff9e7;--gold:#f5c724}
+.wrap{max-width:1264px;padding:clamp(34px,5vw,76px) clamp(16px,3vw,32px);margin:auto}
+.line{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;margin-bottom:24px}
+.line h2{font-size:clamp(32px,4vw,54px);line-height:1.08;overflow-wrap:anywhere;text-wrap:balance}
+.line a,.info strong{font-size:14px;color:var(--gold);font-weight:700;width:fit-content;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;transition:background-size .3s;padding-bottom:3px}
+.line a{padding-block:10px}
+.list{display:flex;flex-wrap:wrap;gap:18px}
+.card{display:flex;position:relative;isolation:isolate;flex:1 1 320px;min-width:0;overflow:hidden;border-radius:22px;background:#173b2e;transition:transform .3s ease}
+.card:focus-visible,.line a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.frame{position:relative;overflow:hidden}
+.frame img{object-fit:cover;transition:transform .65s cubic-bezier(.22,1,.36,1)}
+.info{display:flex;flex-direction:column;align-items:flex-start;gap:7px;overflow-wrap:anywhere;min-width:0;padding:clamp(18px,2.3vw,32px)}
+.info h3{font-size:clamp(22px,2.1vw,32px);font-weight:700;line-height:1.12;text-wrap:balance}
+.info span{color:#ffdf67;font-weight:650;font-size:15px}
+.info p{color:#ecf5ed;font-size:14px}
+.info strong{margin-top:8px;background-size:0 1px}
+.home .card{min-height:345px;align-items:flex-end}
+.home .frame,.home .frame:after{position:absolute;inset:0;z-index:-1}
+.home .frame:after{content:"";z-index:1;background:linear-gradient(180deg,transparent 0%,#03140d44 30%,#041b13f5 96%)}
+.home .info{padding-top:140px;text-shadow:0 1px 5px #04150d}
+.home .card:first-child{flex-grow:1.5;border-radius:22px 80px 22px 22px}
+.home .card:nth-child(3n+2){border-radius:80px 22px 22px 22px}
+.home .card:only-child{min-height:300px;background:linear-gradient(115deg,#1e4a35,#0f2c20);align-items:center}
+.home .card:only-child .frame{left:41%;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%)}
+.home .card:only-child .frame:after{background:none}
+.home .card:only-child .info{width:43%;padding:24px}
+.booking{background:#102c22}
+.booking .wrap{padding-block:28px}
+.booking .line h2{font-size:clamp(28px,3vw,38px)}
+.booking .line{margin-bottom:14px}
+.booking .card{flex-basis:440px;align-items:center;border:1px solid #f7d15a33;border-radius:16px;background:#0a211a}
+.booking .frame{width:clamp(100px,28%,180px);align-self:stretch;flex-shrink:0;clip-path:polygon(0 0,100% 0,88% 100%,0 100%)}
+.booking .info{padding:16px;gap:4px;flex:1}
+.booking .info h3{font-size:20px}
+.booking .info span,.booking .info p{font-size:13px}
+.booking .card:only-child strong{position:absolute;right:24px;top:calc(50% - 18px)}
+.booking .card:only-child .info{padding-right:140px}
+@media(max-width:700px){
+ .home .card,.home .card:only-child{align-items:flex-end;min-height:300px}
+ .home .card:only-child .info{width:100%;padding:140px 18px 18px}
+ .home .card:only-child .frame{left:0;clip-path:none}
+ .home .card:only-child .frame:after{background:linear-gradient(transparent,#041b13fa)}
+ .booking .card:only-child strong{position:static}
+ .booking .card:only-child .info,.booking .info{padding:14px 10px}
+ .booking .frame{width:30%}
+ .booking .info h3{font-size:17px}
+}
+@keyframes openPhoto{from{clip-path:inset(8% 5% 8% 5% round 36px)}to{clip-path:inset(0 round 0)}}
+@keyframes lift{from{translate:0 14px;opacity:.4}}
+@keyframes slideIn{from{translate:-16px 0;opacity:.5}}
+@media(prefers-reduced-motion:no-preference){
+ .card:is(:hover,:focus-visible,:active) img{transform:scale(1.07)}
+ .card:is(:hover,:focus-visible,:active) strong{background-size:100% 1px}
+ .card:active{transform:scale(.985)}
+ .line a:hover{background-size:40% 1px}
+ .booking .card{animation:slideIn .45s ease-out}
+ .home .card{animation:openPhoto .65s ease-out}
+ .line h2,.home .info{animation:lift .5s ease-out}
+ @supports(animation-timeline:view()){
+   .home .card,.home .info,.line h2,.booking .card{animation-timeline:view();animation-range:entry 0% entry 75%;animation-fill-mode:both}
+ }
+}
+@media(prefers-reduced-motion:reduce){.card,.frame img,.info strong,.line a{transition:none}}

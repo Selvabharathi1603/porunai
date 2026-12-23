@@ -1,0 +1,51 @@
+
+> porunai-frontend@0.1.0 build
+> next build
+
+▲ Next.js 16.5.1 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 86ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.9s
+  Running TypeScript ...
+  Finished TypeScript in 9.8s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/17) ...
+  Generating static pages using 11 workers (4/17) 
+  Generating static pages using 11 workers (8/17) 
+  Generating static pages using 11 workers (12/17) 
+✓ Generating static pages using 11 workers (17/17) in 2.5s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /about
+├ ○ /admin
+├ ○ /admin/login
+├ ƒ /api/revalidate
+├ ƒ /banquet
+├ ○ /banquet-hall
+├ ƒ /book-now
+├ ƒ /cafe
+├ ○ /co-working
+├ ○ /cowork
+├ ƒ /coworking
+├ ○ /login
+├ ○ /membership
+├ ○ /my-bookings
+├ ƒ /passes
+├ ƒ /pool
+├ ○ /swimming-pool
+└ ○ /turf
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+npm notice
+npm notice New major version of npm available! 10.8.2 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

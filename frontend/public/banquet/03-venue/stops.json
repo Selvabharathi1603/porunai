@@ -1,0 +1,110 @@
+[
+  {
+    "id": "stage",
+    "zoneKey": "stage",
+    "title": "Stage",
+    "dimensions": "14 ft × 8 ft",
+    "timeSec": 2.0,
+    "holdDuration": 0.75,
+    "imageUrl": "01-stage.png",
+    "whatsappPrefill": "Hello Porunai, could you share details about the Stage for my event?",
+    "sortOrder": 1,
+    "isVisible": true
+  },
+  {
+    "id": "vip-lounge",
+    "zoneKey": "vip-lounge",
+    "title": "VIP Lounge",
+    "dimensions": "6 ft × 8 ft",
+    "timeSec": 5.208,
+    "holdDuration": 0.75,
+    "imageUrl": "02-vip-lounge.png",
+    "whatsappPrefill": "Hello Porunai, could you share details about the VIP Lounge for my event?",
+    "sortOrder": 2,
+    "isVisible": true
+  },
+  {
+    "id": "dining-tables",
+    "zoneKey": "dining-tables",
+    "title": "Dining Tables",
+    "dimensions": "5 tables · 50 seats",
+    "timeSec": 8.542,
+    "holdDuration": 0.75,
+    "imageUrl": "03-dining-tables.png",
+    "whatsappPrefill": "Hello Porunai, could you share details about the Dining Tables for my event?",
+    "sortOrder": 3,
+    "isVisible": true
+  },
+  {
+    "id": "dance-floor",
+    "zoneKey": "dance-floor",
+    "title": "Dance Floor",
+    "dimensions": "12 ft × 12 ft",
+    "timeSec": 11.75,
+    "holdDuration": 0.75,
+    "imageUrl": "04-dance-floor.png",
+    "whatsappPrefill": "Hello Porunai, could you share details about the Dance Floor for my event?",
+    "sortOrder": 4,
+    "isVisible": true
+  },
+  {
+    "id": "buffet-area",
+    "zoneKey": "buffet-area",
+    "title": "Buffet Area",
+    "dimensions": "10 ft × 4 ft",
+    "timeSec": 15.167,
+    "holdDuration": 0.75,
+    "imageUrl": "05-buffet-area.png",
+    "whatsappPrefill": "Hello Porunai, could you share details about the Buffet Area for my event?",
+    "sortOrder": 5,
+    "isVisible": true
+  },
+  {
+    "id": "lounge-area",
+    "zoneKey": "lounge-area",
+    "title": "Lounge Area",
+    "dimensions": "8 ft × 6 ft",
+    "timeSec": 18.542,
+    "holdDuration": 0.75,
+    "imageUrl": "06-lounge-area.png",
+    "whatsappPrefill": "Hello Porunai, could you share details about the Lounge Area for my event?",
+    "sortOrder": 6,
+    "isVisible": true
+  },
+  {
+    "id": "entrance-gateway",
+    "zoneKey": "entrance-gateway",
+    "title": "Entrance Gateway",
+    "dimensions": "6 ft × 8 ft",
+    "timeSec": 21.792,
+    "holdDuration": 0.75,
+    "imageUrl": "07-entrance-gateway.png",
+    "whatsappPrefill": "Hello Porunai, could you share details about the Entrance Gateway for my event?",
+    "sortOrder": 7,
+    "isVisible": true
+  },
+  {
+    "id": "dessert-station",
+    "zoneKey": "dessert-station",
+    "title": "Dessert Station",
+    "dimensions": "8 ft × 4 ft",
+    "timeSec": 25.208,
+    "holdDuration": 0.75,
+    "imageUrl": "08-dessert-station.png",
+    "whatsappPrefill": "Hello Porunai, could you share details about the Dessert Station for my event?",
+    "sortOrder": 8,
+    "isVisible": true
+  },
+  {
+    "id": "photo-booth",
+    "zoneKey": "photo-booth",
+    "title": "Photo Booth",
+    "dimensions": "6 ft × 6 ft",
+    "timeSec": 28.417,
+    "holdDuration": 0.75,
+    "imageUrl": "09-photo-booth.png",
+    "whatsappPrefill": "Hello Porunai, could you share details about the Photo Booth for my event?",
+    "sortOrder": 9,
+    "isVisible": true
+  }
+]

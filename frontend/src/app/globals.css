@@ -1,0 +1,202 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-tamil: "Noto Sans Tamil", sans-serif;
+  --porunai-bg: #122b21;
+  --porunai-card: #17362a;
+  --porunai-gold: #f5c724;
+  --porunai-gold-hover: #ffd644;
+  --porunai-text: #f4f6f5;
+  --porunai-muted: #b5c7bf;
+  --porumai-green: #142d27;
+  --porumai-yellow: #fed93c;
+  --porumai-white: #ffffff;
+  --porumai-background: #0d211c;
+  --porumai-surface: #1c3b33;
+  --porumai-surface-hover: #23483e;
+  --porumai-secondary: #bbcbc5;
+  --porumai-border: rgba(255, 255, 255, 0.12);
+  --porumai-accent-border: rgba(254, 217, 60, 0.35);
+  /* Strict Porunai Logo Colour Tokens */
+  --porunai-green: #122b21;
+  --porunai-green-deep: #0b1b14;
+  --porunai-green-surface: #17362a;
+  --porunai-yellow: #f5c724;
+  --porunai-yellow-bright: #fed93c;
+  --porunai-white: #ffffff;
+  --porunai-glass: rgba(18, 43, 33, 0.72);
+  --porunai-glass-strong: rgba(11, 27, 20, 0.84);
+  --porunai-border: rgba(255, 255, 255, 0.12);
+  --porunai-border-selected: rgba(245, 199, 36, 0.75);
+  --porunai-text-secondary: rgba(255, 255, 255, 0.78);
+  --porunai-shadow: 0 24px 60px rgba(7, 19, 14, 0.48);
+}
+
+@keyframes porunai-card-shine {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  42% {
+    transform: translateX(220%) skewX(-22deg);
+    opacity: 1;
+  }
+  48%,
+  100% {
+    transform: translateX(220%) skewX(-22deg);
+    opacity: 0;
+  }
+}
+
+@keyframes porunai-corner-glint {
+  0%,
+  68%,
+  100% {
+    transform: scale(0.4) rotate(0deg);
+    opacity: 0;
+  }
+  78% {
+    transform: scale(1) rotate(45deg);
+    opacity: 0.9;
+  }
+  88% {
+    transform: scale(0.4) rotate(90deg);
+    opacity: 0;
+  }
+}
+
+.porunai-shine-sweep {
+  animation: porunai-card-shine 7.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.porunai-glint-star {
+  animation: porunai-corner-glint 7.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .porunai-shine-sweep,
+  .porunai-glint-star {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 96px;
+    scroll-behavior: smooth;
+  }
+  html,
+  body {
+    background-color: #122b21;
+    color: #f4f6f5;
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  h1,
+  h2,
+  .font-editorial {
+    font-family: var(--font-display), Georgia, serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .porunai-bg-shine {
+    background-color: #122b21;
+    background-image:
+      radial-gradient(ellipse 75% 40% at 50% 0%, rgba(245, 199, 36, 0.14), transparent 70%),
+      radial-gradient(circle 480px at 85% 25%, rgba(245, 199, 36, 0.07), transparent 75%),
+      linear-gradient(180deg, #153327 0%, #122b21 55%, #0f241b 100%);
+  }
+
+  .porunai-card-shine {
+    background: linear-gradient(
+      165deg,
+      rgba(245, 199, 36, 0.08) 0%,
+      rgba(23, 54, 42, 0.9) 40%,
+      rgba(17, 41, 32, 0.96) 100%
+    );
+    border: 1px solid rgba(245, 199, 36, 0.24);
+    box-shadow:
+      0 14px 34px rgba(7, 19, 14, 0.4),
+      inset 0 1px 0 rgba(245, 199, 36, 0.25);
+    transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+  }
+
+  .porunai-card-shine:hover {
+    transform: translateY(-3px);
+    border-color: rgba(245, 199, 36, 0.55);
+    box-shadow:
+      0 18px 42px rgba(7, 19, 14, 0.5),
+      inset 0 1px 0 rgba(255, 214, 68, 0.45);
+  }
+
+  /* Liquid / Glass Capsule Navbar in Porunai Logo Theme */
+  .porunai-liquid-nav {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+      180deg,
+      rgba(23, 54, 42, 0.72) 0%,
+      rgba(18, 43, 33, 0.58) 50%,
+      rgba(23, 54, 42, 0.78) 100%
+    );
+    backdrop-filter: blur(22px) saturate(155%);
+    -webkit-backdrop-filter: blur(22px) saturate(155%);
+    border: 1px solid rgba(245, 199, 36, 0.34);
+    box-shadow:
+      0 18px 44px rgba(6, 18, 13, 0.55),
+      inset 0 1.5px 1px rgba(245, 199, 36, 0.45),
+      inset 0 -2px 6px rgba(245, 199, 36, 0.16),
+      inset 10px 0 18px rgba(245, 199, 36, 0.06),
+      inset -10px 0 18px rgba(245, 199, 36, 0.06);
+  }
+
+  /* Curved Top & Bottom Liquid Specular Highlights */
+  .porunai-liquid-nav::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    border-radius: inherit;
+    background:
+      radial-gradient(
+        65% 45% at var(--lx, 50%) 0%,
+        rgba(245, 199, 36, 0.28),
+        transparent 75%
+      ),
+      radial-gradient(
+        55% 40% at calc(100% - var(--lx, 50%)) 100%,
+        rgba(244, 246, 245, 0.12),
+        transparent 75%
+      );
+    transition: background 120ms ease-out;
+  }
+
+  .porunai-liquid-pill {
+    background: linear-gradient(
+      180deg,
+      rgba(255, 222, 92, 0.96) 0%,
+      rgba(245, 199, 36, 0.92) 100%
+    );
+    color: #122b21;
+    box-shadow:
+      0 6px 20px rgba(245, 199, 36, 0.32),
+      inset 0 1px 1px rgba(255, 255, 255, 0.65);
+  }
+}
+/* Touch counterparts for the shared public card and button interactions. */
+@media (hover: none) and (prefers-reduced-motion: no-preference) {
+  .club-public :where(button,a[href]):not(:disabled):active {scale:.975;transition:scale .14s ease-out}
+  .club-public .group:active img[class*="group-hover:scale-"] {scale:1.05}
+  .club-public .group:active [class*="group-hover:opacity-100"] {opacity:1}
+  .club-public .group:active [class*="group-hover:translate-x-full"] {translate:100% 0}
+  .club-public .group:active [class*="group-hover:text-[#F5C724]"] {color:#f5c724}
+}
